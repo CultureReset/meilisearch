@@ -1,11 +1,22 @@
-> **CultureReset fork of [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch).** A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/meilisearch/meilisearch).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch). A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **License:** see upstream; this fork does not change it.
+
+### What this fork changes
+
+Compared with upstream `main` (checked 2026-12-07), the default branch `main` has 1 CultureReset commit and is 357 upstream commits behind:
+
+- `e328da6` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+**Last month (since 2026-11-07):** `e328da6` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/meilisearch/meilisearch). The upstream README follows unchanged.
 
 ---
 
